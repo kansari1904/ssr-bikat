@@ -75,12 +75,12 @@ const PopularSection = () => {
                     {categories.map((cat, i) => (
                         <div key={i} className="flex-1 flex flex-col items-center gap-3 min-w-0">
 
-                            <div className="w-full max-w-[70px] lg:max-w-[50px] xl:max-w-[90px] aspect-square rounded-full overflow-hidden">
+                            <div className="relative w-full max-w-[70px] lg:max-w-[50px] xl:max-w-[90px] aspect-square rounded-full overflow-hidden">
                                 <Image
                                     src={cat.img}
                                     alt={cat.label}
                                     fill
-                                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                                    sizes="64px"
                                     className="w-full h-full object-cover"
                                 />
                             </div>
